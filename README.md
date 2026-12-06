@@ -15,4 +15,4 @@ I also attended the [Recurse Center](https://www.recurse.com/) a little while ba
 
 ###### Get in touch
 - 📧 Email me: talzaken@gmail.com
-- 💻 Visit my website: [talzaken.com](https://talzaken.pythonanywhere.com/)
+- 💻 Visit my website: [talzaken.com](https://talzaken.com/)
